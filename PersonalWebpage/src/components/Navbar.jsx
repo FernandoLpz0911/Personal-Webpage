@@ -22,6 +22,15 @@ const Navbar = () => {
   }, []);
 
   useEffect(() => {
+    if (!mobileOpen) return undefined;
+    const closeOnEscape = (event) => {
+      if (event.key === 'Escape') setMobileOpen(false);
+    };
+    window.addEventListener('keydown', closeOnEscape);
+    return () => window.removeEventListener('keydown', closeOnEscape);
+  }, [mobileOpen]);
+
+  useEffect(() => {
     document.body.style.overflow = mobileOpen ? 'hidden' : '';
     return () => {
       document.body.style.overflow = '';
@@ -41,7 +50,6 @@ const Navbar = () => {
                 href={link.href}
                 className="nav-link"
                 onClick={() => setMobileOpen(false)}
-                {...(link.href.endsWith('.pdf') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
               >
                 {link.name}
               </a>
