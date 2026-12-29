@@ -53,7 +53,7 @@ const otherProjects = [
   },
   {
     title: "ProphetHacks 2026: Autonomous Trading Agent",
-    description: "Autonomous trading agent live on Kalshi for 14 days unattended, with an LLM forecasting ensemble and an 8-constraint risk pipeline.",
+    description: "Autonomous trading agent that ran a 14-day unattended simulation on live Kalshi market data, with an LLM forecasting ensemble and an 8-constraint risk pipeline.",
     techStack: ["Python", "GCP", "Docker", "SQLite"],
     repo: "https://github.com/FernandoLpz0911/NailongUIC-ProphetHacks",
   }
