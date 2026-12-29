@@ -7,7 +7,7 @@ const skillGroups = [
   },
   {
     category: "ML & Data",
-    items: ["XGBoost", "scikit-learn", "CoreML", "YOLO11 (pose)", "LangChain", "RAG"]
+    items: ["XGBoost", "scikit-learn", "CoreML", "YOLO11 (pose)", "RAG"]
   },
   {
     category: "Frameworks",
