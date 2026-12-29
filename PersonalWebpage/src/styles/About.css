@@ -23,11 +23,7 @@
 }
 
 .education-block {
-  margin-top: 1rem;
-  padding: 1.5rem;
-  background-color: var(--color-surface);
-  border-left: 3px solid var(--color-brand-primary);
-  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1rem 0 1.5rem;
 }
 
 .uni-info {

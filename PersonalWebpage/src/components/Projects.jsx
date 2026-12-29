@@ -4,13 +4,13 @@ import '../styles/Projects.css';
 const projects = [
   {
     id: 1,
-    title: "Voxylex AI — Clinical Speech Research Platform",
+    title: "Voxylex AI: Clinical Speech Research Platform",
     description: "Multi-app clinical platform (iOS/Android, Windows, web) on one Firebase backend for UIC oropharyngeal research, backed by 2,100+ Flutter tests and 650+ Jest tests.",
     techStack: ["Flutter", "Firebase", "Dart", "Cloud Run", "GitHub Actions"],
   },
   {
     id: 2,
-    title: "Orosense — Real-Time Oral Motor Assessment",
+    title: "Orosense: Real-Time Oral Motor Assessment",
     description: "iOS app measuring tongue function in real millimeters via TrueDepth depth data and a custom Swift/CoreML pose-detection pipeline.",
     techStack: ["Swift", "CoreML", "YOLO11-pose", "TrueDepth"],
   },
@@ -38,13 +38,13 @@ const projects = [
   {
     id: 6,
     title: "RepIQ",
-    description: "Full-stack fitness app pairing an XGBoost 1RM-prediction backend with an offline-first Dart inference engine for no-network use.",
-    techStack: ["Flutter", "Python", "XGBoost", "FastAPI", "GCP"],
+    description: "Workout tracker that works offline and suggests the weight and reps for your next session. A separate Python API trains an XGBoost model on your lifting history.",
+    techStack: ["Flutter", "Python", "XGBoost", "FastAPI", "SQLite"],
     repo: "https://github.com/FernandoLpz0911/Workout-XGBoost-Model",
   },
   {
     id: 7,
-    title: "ProphetHacks 2026 — Autonomous Trading Agent",
+    title: "ProphetHacks 2026: Autonomous Trading Agent",
     description: "Autonomous trading agent live on Kalshi for 14 days unattended, with an LLM forecasting ensemble and an 8-constraint risk pipeline.",
     techStack: ["Python", "GCP", "Docker", "SQLite"],
     repo: "https://github.com/FernandoLpz0911/NailongUIC-ProphetHacks",

@@ -51,7 +51,7 @@ const Experience = () => {
             <div key={exp.id} className="cv-entry">
               <div className="cv-entry-header">
                 <h3 className="cv-role">
-                  {exp.role} <span className="cv-company">— {exp.company}</span>
+                  {exp.role}<span className="cv-company">, {exp.company}</span>
                 </h3>
                 <span className="cv-period">{exp.period}</span>
               </div>
