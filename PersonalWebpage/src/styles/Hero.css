@@ -35,6 +35,11 @@
 .hero-focus {
   font-size: 1rem;
   color: var(--color-text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.hero-looking {
+  color: var(--color-text-primary);
   margin-bottom: 2rem;
 }
 

@@ -1,8 +1,7 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import '../styles/Navbar.css';
 
 const navLinks = [
-  { name: 'Home', href: '#home' },
   { name: 'Projects', href: '#projects' },
   { name: 'Experience', href: '#experience' },
   { name: 'Leadership', href: '#leadership' },
