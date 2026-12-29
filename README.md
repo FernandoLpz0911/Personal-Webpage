@@ -1,72 +1,22 @@
-# Fernando Lopez - Personal Portfolio
-A responsive single-page application (SPA) designed to showcase software engineering projects and technical experience. Built with React and Vite, this project emphasizes component modularity, custom CSS architecture, and serverless integrations.
+# Personal website
 
-# Key Features
-Dynamic Background System: Implements a custom PuzzleBackground component using SVG paths and probabilistic rendering loops to create organic, non-deterministic animations.
+Source of [fernandolpz.dev](https://fernandolpz.dev), a single-page portfolio built with React and Vite.
 
-Custom Design System: Utilizes a centralized CSS variable strategy (global.css) for consistent theming across typography, spacing, and the specific "Carbon & Gold" color palette.
+## Run it
 
-Responsive Architecture: fluid layout adapters for mobile and desktop viewports, managed via native CSS media queries and React state listeners.
-
-Tech Stack
-Core: React 18+
-
-Build Tool: Vite
-
-Styling: CSS3 (Variables, Flexbox, Grid, Keyframe Animations)
-
-Services: EmailJS (Form Handling)
-
-# Installation & Setup
-Clone the repository
-
-'''
-Bash
-
-git clone https://github.com/FernandoLpz0911/portfolio.git
-cd portfolio
-Install dependencies
-'''
-
-'''
-Bash
-
+```bash
+git clone https://github.com/FernandoLpz0911/Personal-Webpage.git
+cd Personal-Webpage/PersonalWebpage
 npm install
-Run the development environment
-'''
+npm run dev      # http://localhost:5173
+```
 
-'''
-Bash
+`npm run lint` checks the code and `npm run build` writes the production site to `dist/`.
 
-npm run dev
-Build for production
-'''
+## Where things are
 
-'''
-Bash
-
-npm run build
-'''
-
-# Project Structure
-
-'''
-Plaintext
-
-src/
-├── assets/          # Static media assets
-├── components/      # Functional React components
-│   ├── Experience.jsx # Timeline visualization
-│   ├── PuzzleBackground.jsx # SVG animation logic
-│   └── ...
-├── styles/          # Stylesheets
-│   ├── global.css   # Root variables and reset
-│   ├── App.css      # Layout scaffolding
-│   └── ...
-├── App.jsx          # Main application composition
-└── main.jsx         # DOM entry point
-
-'''
-
-# License
-Distributed under the MIT License.
+| Path | What it holds |
+|---|---|
+| `PersonalWebpage/src/components/` | One component per page section. Projects are a list at the top of `Projects.jsx` |
+| `PersonalWebpage/src/styles/` | One stylesheet per section; `global.css` holds the shared colors and fonts |
+| `PersonalWebpage/public/` | Images and the resume PDF |
