@@ -12,7 +12,7 @@ const Hero = () => {
           Clinical ML, computer vision and full-stack systems
         </p>
         <p className="hero-focus hero-looking">
-          I graduate in May 2027 and I'm looking for a new-grad software role in Chicago.
+          I graduate in June 2027 and I'm looking for a new-grad software role in Chicago.
         </p>
 
         <div className="hero-links">

@@ -32,7 +32,7 @@ const About = () => {
               <h3 className="skills-title">Education</h3>
               <div className="uni-info">
                 <span className="uni-name">University of Illinois Chicago</span>
-                <span className="uni-degree">B.S. in Computer Science (Expected May 2027)</span>
+                <span className="uni-degree">B.S. in Computer Science (Expected June 2027)</span>
               </div>
             </div>
             <p>
