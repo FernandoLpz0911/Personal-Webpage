@@ -11,7 +11,7 @@ const Hero = () => {
           Undergraduate Research Engineer at UIC (Sanchez Research Lab)
         </p>
         <p className="hero-focus">
-          Clinical ML &middot; Computer Vision &middot; Full-Stack Systems
+          Clinical ML, computer vision and full-stack systems
         </p>
 
         <div className="hero-links">

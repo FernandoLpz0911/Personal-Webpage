@@ -38,7 +38,7 @@ const About = () => {
             </div>
             <p>
               I'm an Undergraduate Research Engineer at UIC's Sanchez Research Lab, building the clinical
-              software platform behind ongoing oropharyngeal research — spanning Flutter/Firebase app
+              software platform behind ongoing oropharyngeal research, spanning Flutter/Firebase app
               development, and Swift/CoreML on-device ML.
             </p>
             <p>
