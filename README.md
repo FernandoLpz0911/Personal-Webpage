@@ -15,6 +15,7 @@ npm run dev      # http://localhost:5173
 
 ## Where things are
 
-- `PersonalWebpage/src/components/`: One component per page section. Projects are a list at the top of `Projects.jsx`
+- `PersonalWebpage/src/components/`: One component per page section. Projects are two lists at the top of `Projects.jsx`
+- `PersonalWebpage/chicago-311/`: A page about one project, plain HTML
 - `PersonalWebpage/src/styles/`: One stylesheet per section; `global.css` holds the shared colors and fonts
 - `PersonalWebpage/public/`: Images and the resume PDF

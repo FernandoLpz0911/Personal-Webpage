@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/styles/global.css" />
+    <link rel="stylesheet" href="/src/styles/project-page.css" />
+
+    <title>Chicago 311 Response Times | Fernando Lopez</title>
+    <meta name="description" content="How long do Chicagoans wait after calling 311? I loaded about 7.5 million requests into PostgreSQL to find out." />
+    <link rel="canonical" href="https://fernandolpz.dev/chicago-311/" />
+    <meta name="theme-color" content="#050505" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://fernandolpz.dev/chicago-311/" />
+    <meta property="og:title" content="Chicago 311 Response Times" />
+    <meta property="og:description" content="How long do Chicagoans wait after calling 311? I loaded about 7.5 million requests into PostgreSQL to find out." />
+    <meta property="og:image" content="https://fernandolpz.dev/preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <main class="project-page">
+      <a href="/#projects">Fernando Lopez, all projects</a>
+
+      <h1>Chicago 311 Response Times</h1>
+      <p>
+        When someone in Chicago calls 311 about a pothole or a broken streetlight, how long do they wait?
+        And does it depend on where they live? The city publishes every request, so I loaded all of them
+        since 2023, about 7.5 million, and asked.
+      </p>
+
+      <img src="/projects/chicago-311.webp" width="1280" height="768" alt="Bar chart of the median days to close for the 12 most common 311 request types, from 155 days for a tree removal inspection to 0.4 for a traffic signal" />
+
+      <h2>What I found</h2>
+      <ul>
+        <li>Where you live matters. An abandoned car waits a median of 18 days in Lincoln Park and 2.7 days in the Loop.</li>
+        <li>A normal wait can hide a very long one. Half of bicycle requests close within 8.5 days, but one in ten takes more than 503 days.</li>
+        <li>Garbage cart repairs got slower, from a median of 15.5 days for 2023 requests to 30.5 days for 2026.</li>
+        <li>Calling, using the website or using the app mostly makes no difference. For 6 of the 10 most common requests they are within 15% of each other.</li>
+      </ul>
+      <p>
+        These numbers are from November 2026. They leave out requests that are still open, so the real
+        waits are probably longer. The data also can't say why one area waits longer than another.
+      </p>
+
+      <h2>How it works</h2>
+      <p>
+        A Python program asks the city's API for whatever changed since the last run and saves it in
+        PostgreSQL. The place where it stopped is saved together with the rows, so if a run fails halfway
+        the next one picks up without missing anything.
+      </p>
+      <p>
+        SQL views then clean the data. For example, 1.4 million airplane noise complaints are closed almost
+        as soon as they are opened, because the city only forwards them. Counting those would make the
+        city look much faster than it is, so they are left out. Each finding has its own query.
+      </p>
+      <p>
+        The city can change its data at any time. The Python and SQL have their own tests, and a set of
+        Playwright tests checks the live API every night for changes that would break the load.
+      </p>
+
+      <h2>Look closer</h2>
+      <p>
+        <a href="https://github.com/FernandoLpz0911/chicago-311-response-times">The code</a>, and
+        <a href="https://github.com/FernandoLpz0911/chicago-311-response-times/blob/dev/docs/findings.md">all the findings with their limits</a>.
+      </p>
+    </main>
+  </body>
+</html>
