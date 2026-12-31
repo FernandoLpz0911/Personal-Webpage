@@ -11,6 +11,7 @@ const mainProjects = [
     techStack: ["Python", "PostgreSQL", "SQL", "Playwright", "GitHub Actions"],
     page: "/chicago-311/",
     repo: "https://github.com/FernandoLpz0911/chicago-311-response-times",
+    dashboard: "https://public.tableau.com/app/profile/fernando.lopez5518/viz/Chicago311ResponseTimes/1Longwaits",
   },
   {
     title: "LotTrail",
@@ -21,6 +22,8 @@ const mainProjects = [
     result: "Every fact shows the file and row it came from. A row it can't read is set aside with the reason, never guessed.",
     techStack: ["Python", "FastAPI", "React", "SQLite", "IBM Granite"],
     repo: "https://github.com/FernandoLpz0911/LotTrail",
+    demo: "https://lottrail-demo.onrender.com",
+    video: "/projects/lottrail-demo.mp4",
   },
   {
     title: "StudyEngine",
@@ -35,6 +38,13 @@ const mainProjects = [
 ];
 
 const otherProjects = [
+  {
+    title: "Smart-To-Do",
+    description: "A to-do backend in Go and PostgreSQL. Sending the same request ten times still makes one task, a 9:00 task stays at 9:00 across a clock change, and every action can be undone. There is a test for each.",
+    techStack: ["Go", "PostgreSQL", "Docker"],
+    repo: "https://github.com/FernandoLpz0911/Smart-To-Do",
+    demo: "https://smart-to-do-demo.onrender.com",
+  },
   {
     title: "Voxylex AI: Clinical Speech Research Platform",
     description: "Multi-app clinical platform (iOS/Android, Windows, web) on one Firebase backend for UIC oropharyngeal research, backed by 2,100+ Flutter tests and 650+ Jest tests.",
@@ -96,6 +106,15 @@ const Projects = () => {
               <p className="tech-stack">{project.techStack.join(', ')}</p>
               <p className="project-links">
                 {project.page && <a className="project-link" href={project.page}>Read about it</a>}
+                {project.demo && (
+                  <a className="project-link" href={project.demo} target="_blank" rel="noopener noreferrer" title="First load can be slow while the free server wakes up">Live demo</a>
+                )}
+                {project.dashboard && (
+                  <a className="project-link" href={project.dashboard} target="_blank" rel="noopener noreferrer">View dashboard</a>
+                )}
+                {project.video && (
+                  <a className="project-link" href={project.video} target="_blank" rel="noopener noreferrer">Watch demo</a>
+                )}
                 <CodeLink project={project} />
               </p>
             </div>
@@ -109,7 +128,14 @@ const Projects = () => {
               <h4 className="project-title">{project.title}</h4>
               <p className="project-desc">{project.description}</p>
               <p className="tech-stack">{project.techStack.join(', ')}</p>
-              {project.repo && <p className="project-links"><CodeLink project={project} /></p>}
+              {(project.repo || project.demo) && (
+                <p className="project-links">
+                  {project.demo && (
+                    <a className="project-link" href={project.demo} target="_blank" rel="noopener noreferrer" title="First load can be slow while the free server wakes up">Live demo</a>
+                  )}
+                  {project.repo && <CodeLink project={project} />}
+                </p>
+              )}
             </li>
           ))}
         </ul>
