@@ -5,7 +5,7 @@ const roles = [
     id: 0,
     role: "Mentor",
     company: "Women in Computer Science: Aspire To Inspire",
-    period: "Sep 2025 - Present",
+    period: "Aug 2025 - Present",
     description: [
       "Led a 4-person agile team building a real-time chat application in Django and React.",
       "Mentored 4 students through full-stack development and end-to-end deployment of personal web portfolios."
